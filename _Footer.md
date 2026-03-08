@@ -14,7 +14,6 @@
     <tr>
       <td align="center"><a href="Histórias-de-Usuário"><b> HISTÓRIAS</b></a></td>
       <td align="center"><a href="Requisitos-Funcionais"><b> REQUISITOS</b></a></td>
-      <td align="center"><a href="https://github.com/SEU_USUARIO/bitpulse-engine"><b> REPO</b></a></td>
     </tr>
   </table>
 
